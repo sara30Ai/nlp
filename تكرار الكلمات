@@ -1,0 +1,10 @@
+text = "NLP AI NLP python NLP AI"
+frequency = {}
+
+for word in text.split():
+    if word in frequency:
+        frequency[word] += 1 
+    else:
+        frequency[word] = 1
+
+print(frequency)
