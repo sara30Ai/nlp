@@ -1,0 +1,3 @@
+text = "natural language processing is amaizng"
+tokens=text.split()
+print(tokens)
