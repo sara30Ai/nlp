@@ -1,0 +1,4 @@
+text = "أنا احب معالجة اللغات الطبيعية"
+words = text.split()
+print(words)
+print(len(words))
